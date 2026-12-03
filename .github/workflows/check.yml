@@ -3,6 +3,7 @@
 # platforms. No model downloads, no CUDA, no external deps — by design (#140).
 name: check
 
+
 on:
   push:
     branches: [main, dev]
